@@ -15,7 +15,7 @@ I'm looking for a junior developer role where I can contribute, keep learning fa
 ### 🛠️ Stack I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,python,spring,nodejs,html,css,git,github,mysql,postman,linux" />
+  <img src="https://skillicons.dev/icons?i=java,js,python,spring,nodejs,html,css,git,github,mysql,postman,linux,azure,docker" />
 </p>
 
 ---

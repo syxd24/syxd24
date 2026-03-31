@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Syed S.A👋</h1>
 
 <p align="center">
-  <em>JavaFull-Stack Developer · Informatics student · Always building something</em>
+  <em>Java Full-Stack Developer · Informatics student · Always building something</em>
 </p>
 
 ---
